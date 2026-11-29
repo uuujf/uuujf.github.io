@@ -42,7 +42,8 @@ a:hover {
 
 }
 
-section {
+section,
+#people {
   padding: 10px 20px;
 }
 
@@ -74,6 +75,10 @@ img#bioimage {
   margin-left: auto;
   margin-right: auto;
   padding: 10px;
+}
+
+.publications {
+  font-size: 15px;
 }
 
 .publications > li + li {
@@ -137,6 +142,10 @@ h1.page-title {
   body {
     max-width: 100%;
     font-size: 14px;
+  }
+
+  .publications {
+    font-size: inherit;
   }
 
   #people .family-gallery {
