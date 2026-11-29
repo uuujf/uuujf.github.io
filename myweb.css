@@ -2,7 +2,7 @@ body {
   min-height: 100vh;
   max-width: 800px;
   margin: auto;
-  font: 1rem/1.5 "Noto Sans", sans-serif;
+  font: 1rem/1.5 system-ui, sans-serif;
   color: #000;
   background-color: #fff;
 }
