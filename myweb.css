@@ -46,6 +46,14 @@ section {
   padding: 10px 20px;
 }
 
+main ul {
+  padding-inline-start: 1.25rem;
+}
+
+main section > ul > li + li {
+  margin-block-start: 0.5em;
+}
+
 div#bio {
   display: flex;
   justify-content: center;
