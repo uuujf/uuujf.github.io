@@ -34,16 +34,8 @@ a:hover {
   }
 }
 
-section,
-#people {
+section {
   padding: 10px 20px;
-}
-
-footer {
-  margin-top: 1em;
-  padding-inline: 20px;
-  font-size: 0.8em;
-  text-align: right;
 }
 
 section > h2 {
@@ -95,11 +87,17 @@ main section > ul > li + li {
   margin-block-start: 1em;
 }
 
+footer {
+  padding: 5px;
+  font-size: 0.8em;
+  text-align: right;
+}
+
 .family-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  max-width: 33rem;
+  max-width: 30rem;
   margin: 0.75rem auto 0.25rem;
 }
 
