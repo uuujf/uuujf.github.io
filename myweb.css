@@ -1,17 +1,10 @@
 body {
   min-height: 100vh;
   max-width: 800px;
-  padding: 0;
   margin: auto;
-  line-height: 1.5;
-  font-size: 16px;
-  font-family: "Noto Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-variation-settings: "wdth" 100;
-  color: #000000;
-  background-color: #FFFFFF;
+  font: 16px/1.5 "Noto Sans", sans-serif;
+  color: #000;
+  background-color: #fff;
 }
 
 a {
@@ -39,7 +32,6 @@ a:hover {
   a:hover {
     color: #3B7EA1;
   }
-
 }
 
 section,
@@ -55,25 +47,28 @@ main section > ul > li + li {
   margin-block-start: 0.5em;
 }
 
-div#bio {
+#bio {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-div#biotext {
+#bio h1 {
+  text-align: center;
+  font-weight: normal;
+  font-size: min(5vw, 30px);
+}
+
+#biotext {
   max-width: 60%;
   padding: 10px;
 }
 
-img#bioimage {
-  object-fit: cover;
+#bioimage {
   border-radius: 50%;
   max-width: 30%;
-  width: auto;
   height: auto;
-  margin-left: auto;
-  margin-right: auto;
+  margin-inline: auto;
   padding: 10px;
 }
 
@@ -85,98 +80,49 @@ img#bioimage {
   margin-block-start: 1em;
 }
 
-#bio h1 {
-  text-align: center;
-  font-weight: normal;
-  font-size: min(5vw, 30px);
+.family-gallery {
+  max-width: 33rem;
+  margin: 0.75rem auto 0.25rem;
 }
 
-h1.page-title {
-  font-size: 1.5em;
-  margin-block-start: 0.83em;
-  margin-block-end: 0.83em;
+.family-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
 }
 
-#people .family-gallery {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-}
-
-#people .family-gallery figure {
-  box-sizing: border-box;
-  flex: 1;
-  margin: 0;
-  max-width: none;
-  padding: 0;
-}
-
-#people .family-gallery img {
+.family-photos img {
   display: block;
-  object-fit: cover;
-  border-radius: 50%;
-  max-width: 60%;
-  width: auto;
+  width: 100%;
   height: auto;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 10px;
+  border-radius: 6px;
+}
+
+.family-gallery figcaption {
+  margin-top: 8px;
+  text-align: center;
 }
 
 @media screen and (max-width: 600px) {
-  div#bio {
+  body {
+    font-size: 14px;
+  }
+
+  #bio {
     display: block;
   }
 
-  div#biotext {
-    display: block;
-    max-width: 100%;
+  #biotext {
+    max-width: none;
   }
 
-  img#bioimage {
+  #bioimage {
     display: block;
     border-radius: 20%;
     max-width: 40%;
   }
 
-  body {
-    max-width: 100%;
-    font-size: 14px;
-  }
-
   .publications {
     font-size: inherit;
   }
-
-  #people .family-gallery {
-    flex-direction: column;
-  }
-
-  #people .family-gallery figure {
-    width: 100%;
-  }
-
-  #people .family-gallery img {
-    border-radius: 20%;
-    max-width: 30%;
-  }
-}
-
-figure {
-  max-width: min(100%, 400px);
-  display: block;
-  margin: auto;
-  padding: 10px;
-}
-
-figure img {
-  object-fit: cover;
-  border-radius: 20%;
-  max-width: 100%;
-  width: auto;
-  height: auto;
-}
-
-figure figcaption {
-  text-align: center;
 }
