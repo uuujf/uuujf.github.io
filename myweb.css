@@ -8,13 +8,13 @@ body {
 }
 
 a {
-  color: #3B7EA1;
+  color: #397B9E;
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #C4820E;
+  color: #96620C;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -30,13 +30,25 @@ a:hover {
 
   a:focus,
   a:hover {
-    color: #3B7EA1;
+    color: #498BB0;
   }
 }
 
 section,
 #people {
   padding: 10px 20px;
+}
+
+footer {
+  padding-inline: 20px;
+}
+
+section > h2 {
+  margin-block-start: 0.75rem;
+}
+
+section > ul:last-child {
+  margin-block-end: 0;
 }
 
 main ul {
@@ -56,12 +68,12 @@ main section > ul > li + li {
 #bio h1 {
   text-align: center;
   font-weight: normal;
-  font-size: min(5vw, 30px);
+  font-size: clamp(1.5rem, 5vw, 1.875rem);
 }
 
 #biotext {
   max-width: 60%;
-  padding: 10px;
+  padding-block: 10px;
 }
 
 #bioimage {
@@ -81,17 +93,14 @@ main section > ul > li + li {
 }
 
 .family-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
   max-width: 33rem;
   margin: 0.75rem auto 0.25rem;
 }
 
-.family-photos {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-}
-
-.family-photos img {
+.family-gallery img {
   display: block;
   width: 100%;
   height: auto;
@@ -99,7 +108,7 @@ main section > ul > li + li {
 }
 
 .family-gallery figcaption {
-  margin-top: 8px;
+  grid-column: 1 / -1;
   text-align: center;
 }
 

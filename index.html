@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" type="text/css" href="myweb.css">
+  <link rel="stylesheet" href="myweb.css">
 
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="icon" type="image/png" href="images/favicon.png">
@@ -54,7 +54,7 @@
           </p>
         </div>
 
-        <img src="images/jwu_medium.png" alt="Portrait of Jingfeng Wu" id="bioimage" width="640" height="640">
+        <img src="images/jwu_medium.webp" alt="Portrait of Jingfeng Wu" id="bioimage" width="640" height="640">
       </div>
 
       <details>
@@ -119,7 +119,7 @@
         <summary><strong>publications</strong>
         </summary>
 
-        <ul class="publications">
+        <ul id="publications" class="publications">
           <li>
             <a href="https://arxiv.org/abs/2609.39440">
               Principal component regression dominates all monotone spectral filters for linear
@@ -258,7 +258,7 @@
 
         <details>
           <summary>before 2024</summary>
-          <ul class="publications">
+          <ul id="before-2024" class="publications">
             <li>
               <a href="https://arxiv.org/abs/2305.11788">
                 Implicit bias of gradient descent for logistic regression at the edge of stability
@@ -472,25 +472,32 @@
         <li>
           <strong>conference reviewer</strong>
           <ul>
-            <li><a href="https://learningtheory.org">COLT</a>, <a href="https://icml.cc">ICML</a>, <a
-                href="https://neurips.cc">NeurIPS</a>, <a href="https://iclr.cc">ICLR</a>, <a
-                href="https://www.siam.org/conferences-events/siam-conferences/soda26">SODA</a>, <a
-                href="https://aistats.org">AISTATS</a>, <a href="https://algorithmiclearningtheory.org">ALT</a>, <a
-                href="https://www.auai.org">UAI</a>, <a href="https://aaai.org">AAAI</a></li>
+            <li>
+              <a href="https://learningtheory.org">COLT</a>,
+              <a href="https://icml.cc">ICML</a>,
+              <a href="https://neurips.cc">NeurIPS</a>,
+              <a href="https://iclr.cc">ICLR</a>,
+              <a href="https://www.siam.org/conferences-events/siam-conferences/soda26">SODA</a>,
+              <a href="https://aistats.org">AISTATS</a>,
+              <a href="https://algorithmiclearningtheory.org">ALT</a>,
+              <a href="https://www.auai.org">UAI</a>,
+              <a href="https://aaai.org">AAAI</a>
+            </li>
           </ul>
         </li>
 
         <li>
           <strong>journal reviewer</strong>
           <ul>
-            <li><a href="https://www.jmlr.org">JMLR</a>, <a
-                href="https://www.bernoullisociety.org/publications/bernoulli-journal">Bernoulli</a>, <a
-                href="https://www.computer.org/csdl/journal/tp">TPAMI</a>, <a
-                href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=18">IEEE TIT</a>, <a
-                href="https://academic.oup.com/imaiai">Information and Inference</a>, <a
-                href="https://pubsonline.informs.org/journal/moor">MOR</a>, <a href="https://jmlr.org/tmlr">TMLR</a>,
-              <a
-                href="https://siam.org/publications/journals/siam-journal-on-mathematics-of-data-science-simods">SIMODS</a>,
+            <li>
+              <a href="https://www.jmlr.org">JMLR</a>,
+              <a href="https://www.bernoullisociety.org/publications/bernoulli-journal">Bernoulli</a>,
+              <a href="https://www.computer.org/csdl/journal/tp">TPAMI</a>,
+              <a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=18">IEEE TIT</a>,
+              <a href="https://academic.oup.com/imaiai">Information and Inference</a>,
+              <a href="https://pubsonline.informs.org/journal/moor">MOR</a>,
+              <a href="https://jmlr.org/tmlr">TMLR</a>,
+              <a href="https://siam.org/publications/journals/siam-journal-on-mathematics-of-data-science-simods">SIMODS</a>,
               <a href="https://www.jair.org">JAIR</a>
             </li>
           </ul>
@@ -498,21 +505,15 @@
       </ul>
     </section>
 
-    <div id="people">
-      <details>
-        <summary><strong>family</strong></summary>
-        <figure class="family-gallery">
-          <div class="family-photos">
-            <img src="images/wife.png" width="480" height="480" alt="Wife at Longwood Gardens">
-            <img src="images/crabcake.png" width="480" height="480" alt="Crabcake">
-            <img src="images/fishball.png" width="480" height="480" alt="Fishball">
-          </div>
-          <figcaption>
-            Wife, Crabcake, and Fishball
-          </figcaption>
-        </figure>
-      </details>
-    </div>
+    <details id="people">
+      <summary><strong>family</strong></summary>
+      <figure class="family-gallery">
+        <img src="images/wife.webp" width="480" height="480" loading="lazy" alt="Wife at Longwood Gardens">
+        <img src="images/crabcake.webp" width="480" height="480" loading="lazy" alt="Crabcake">
+        <img src="images/fishball.webp" width="480" height="480" loading="lazy" alt="Fishball">
+        <figcaption>Wife, Crabcake, and Fishball</figcaption>
+      </figure>
+    </details>
   </main>
 
   <footer style="text-align:right;font-size:14px;margin-top:10px;">
