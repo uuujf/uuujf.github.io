@@ -102,7 +102,7 @@ h1.page-title {
   display: block;
   object-fit: cover;
   border-radius: 50%;
-  max-width: 100%;
+  max-width: 60%;
   width: auto;
   height: auto;
   margin-left: auto;
@@ -141,7 +141,7 @@ h1.page-title {
 
   #people .family-gallery img {
     border-radius: 20%;
-    max-width: 40%;
+    max-width: 30%;
   }
 }
 
