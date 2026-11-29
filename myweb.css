@@ -68,8 +68,8 @@ img#bioimage {
   padding: 10px;
 }
 
-div.content {
-  padding: 0;
+.publications > li + li {
+  margin-block-start: 1em;
 }
 
 #bio h1 {
