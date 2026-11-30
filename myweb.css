@@ -114,10 +114,6 @@ footer {
 }
 
 @media screen and (max-width: 600px) {
-  body {
-    font-size: 0.875rem;
-  }
-
   #bio {
     display: block;
   }
